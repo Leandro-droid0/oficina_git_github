@@ -1,3 +1,8 @@
+'''
+Docstring for variaveis
+Demostrando como fazer casting no Python
+'''
+
 x = 4 # x é do tipo int
 print(x)
 print (f"tipo de x: {type(x)}")
